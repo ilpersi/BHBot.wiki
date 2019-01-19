@@ -5,6 +5,7 @@
 * Chromedriver
 * Chromium v69
 * JRE
+* Adobe Flash
 
 ## Steps:
 
