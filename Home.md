@@ -15,7 +15,7 @@
 * The first time you run the bot you will need to allow flash, download and install the flash installer for Chromium and log in to your account. Afterwords close the bot, you only need to do this once.
 * Run `init.bat` again and disable all notifications under settings, as they block the bot from reading resource values. Also disable merchants and optionally disable duplicate uncommon/rare familiar persuading.
 * Configure the `settings.ini` to your needs.
-* Once everything is configured run `bhbot.bat` and the bot should start running. If the game window is obtrusive you can use the 'hide' command in console to run it in the background.
+* Once everything is configured run `bhbot.bat` and the bot should start running. If the game window is obtrusive you can use the `hide` command in console to run it in the background.
 
 
 # Compiling Guide:
