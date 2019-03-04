@@ -27,10 +27,10 @@ Releases are generally for milestone versions, to get the latest functionality y
 This is usually caused by having a resolution above 1920x1200, or DPI scaling above 100%.
 
 
-## Multiple Instances
+# Multiple Instances
 
-If you want to run 2 instances of bot in parallel (or even more), then you'll probably need to run two instances of
-chromedriver as well (at least on Windows). That can be done, but needs some adjustments. First of all, you'll need to run your
+If you want to run multiple instances of bot in parallel, then you'll probably need to run multiple instances of
+chromedriver. That can be done, but needs some adjustments. First of all, you'll need to run your
 chromedriver like this:
 `chromedriver.exe --port=9550`
 (in case you want your chromedriver to run on port 9550). The next chromedriver instance will run e.g. on port 9551,
@@ -41,7 +41,17 @@ Now, in order to tell the bot to connect to chromedriver on one of these ports, 
 The second bot instance should be run like this:
 `bhbot.jar chromedriveraddress 127.0.0.1:9551`. This should make two bots run in parallel without disturbing each other.
 
-Note that due to Flash this can be quiet resource intensive. Due to the slow nature of energy regeneration if you wish to run multiple accounts on Windows it is more effective to use a cron-like service (E.G [Z-Cron](https://www.z-cron.com/)) to stagger running and stopping multiple accounts, generally you only need to run the bot for 30 minutes to use 8 hours of shards/energy/tokens/tickets regeneration.
+Note that due to Flash this can be quiet resource intensive. Due to the slow nature of energy regeneration if you wish to run multiple accounts on Windows it is more effective to use a cron-like service (E.G [Z-Cron](https://www.z-cron.com/)) to stagger running and stopping multiple accounts, generally you only need to run the bot for 30 minutes to use 8 hours of shards/energy/tokens/tickets regeneration (a little more if you are bribing rare familiars, and using autoRevive/autoShrine).
+
+To do this you can use one task in z-cron to start the bots batch file, and another batch file with
+
+`taskkill /f /im "chrome.exe"`
+
+`taskkill /f /im "java.exe"`
+
+scheduled to stop the bot.
+
+(Note that Z-cron will need to be ran as admin to reliably kill chrome/java).
 
 # An example Linux setup (depreciated)
 
