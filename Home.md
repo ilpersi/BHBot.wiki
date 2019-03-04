@@ -21,7 +21,14 @@
 # Compiling Guide:
 Releases are generally for milestone versions, to get the latest functionality you can clone the project and compile your own BHBot.jar file using the [Eclipse IDE](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2018-12/R/eclipse-java-2018-12-R-win32-x86_64.zip). The repository contains all the project files/dependencies Eclipse needs so you can import the folder and compile yourself with ease.
 
-# An example Linux setup
+# Common Issues:
+
+## Bot gets stuck at "Game element found. Starting to run bot..."
+This is usually caused by having a resolution above 1920x1200, or DPI scaling above 100%.
+
+# An example Linux setup (depreciated)
+
+This feature is no longer supported and I cannot guarantee it will stay working with future updates. If you want to try it you can find the files [here](https://github.com/Betalord/BHBot/files/2847321/BHBot_Linux.zip).
 
 Here I give an example setup of the bot (and web interface) for Linux. Note that web interface is possible only when BHBot runs
 in Linux, since it injects commands to `screen`, with which bot should be ran.
