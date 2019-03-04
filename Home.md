@@ -26,6 +26,23 @@ Releases are generally for milestone versions, to get the latest functionality y
 ## Bot gets stuck at "Game element found. Starting to run bot..."
 This is usually caused by having a resolution above 1920x1200, or DPI scaling above 100%.
 
+
+## Multiple Instances
+
+If you want to run 2 instances of bot in parallel (or even more), then you'll probably need to run two instances of
+chromedriver as well (at least on Windows). That can be done, but needs some adjustments. First of all, you'll need to run your
+chromedriver like this:
+`chromedriver.exe --port=9550`
+(in case you want your chromedriver to run on port 9550). The next chromedriver instance will run e.g. on port 9551,
+so we'll run it like this: `chromedriver.exe --port=9551`.
+You will  need to run the chromedrivers in separate folders as they create a chrome_profile settings folder in the current directory.
+Now, in order to tell the bot to connect to chromedriver on one of these ports, you'll need to run it like this:
+`bhbot.jar chromedriveraddress 127.0.0.1:9550`. This will make sure that the bot will connect to the first chromedriver instance.
+The second bot instance should be run like this:
+`bhbot.jar chromedriveraddress 127.0.0.1:9551`. This should make two bots run in parallel without disturbing each other.
+
+Note that due to Flash this can be quiet resource intensive. Due to the slow nature of energy regeneration if you wish to run multiple accounts on Windows it is more effective to use a cron-like service (E.G [Z-Cron](https://www.z-cron.com/)) to stagger running and stopping multiple accounts, generally you only need to run the bot for 30 minutes to use 8 hours of shards/energy/tokens/tickets regeneration.
+
 # An example Linux setup (depreciated)
 
 This feature is no longer supported and I cannot guarantee it will stay working with future updates. If you want to try it you can find the files [here](https://github.com/Betalord/BHBot/files/2847321/BHBot_Linux.zip).
