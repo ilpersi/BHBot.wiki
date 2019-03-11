@@ -19,7 +19,7 @@
 
 
 # Compiling Guide:
-Releases are generally for milestone versions, to get the latest functionality you can clone the project and compile your own BHBot.jar file using the [Eclipse IDE](https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2018-12/R/eclipse-java-2018-12-R-win32-x86_64.zip). The repository contains all the project files/dependencies Eclipse needs so you can import the folder and compile yourself with ease.
+Releases are generally for milestone versions, to get the latest functionality you can clone the project and compile your own BHBot.jar. BHBot is using [Maven](https://maven.apache.org/what-is-maven.html) to manage dependencies and can be compiled with your IDE of choice. We recommend to use [IntelliJ](https://www.jetbrains.com/idea/) as the community edition has built-in support for Maven.
 
 # Common Issues:
 
