@@ -15,7 +15,7 @@ Short answer: NO.
 
 Long answer: after a 7-day free trial, it costs $4.99 USD once, per-platform (iOS, Android, Desktop). For better details please refer to the [official Pushover documentation](https://pushover.net/faq#overview-fees).
 
-Please note that the BHBot development team is not in anyway related or affiliated with the Pushover ones and that the Pushover integration is an optional feature.
+Please note that the BHBot development team is not in anyway related or affiliated with the Pushover one and that the Pushover integration is an optional feature.
 
 ## What can be notified with Pushover
 The following settings.ini parameters are available to manage the Pushover integration
