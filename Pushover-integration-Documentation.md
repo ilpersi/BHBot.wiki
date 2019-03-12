@@ -1,0 +1,18 @@
+# Pushover documentation
+
+## What is Pushover?
+In short, Pushover is a service to receive instant push notifications on your phone or tablet from a variety of sources.
+
+## How do I use Pushover
+To get started:
+1. Install the [client app](https://pushover.net/clients) on your iPhone/iPad/iPod Touch or Android device, or register your [Desktop](https://pushover.net/clients/desktop) browser.
+2. Launch the client and it will walk you through creating a Pushover account and registering your device with their servers.
+3. You'll get a new User Key e-mailed to you (which that is also available in the Pushover [dashboard](https://pushover.net/dashboard) or through the Settings menu of the Pushover client app on your device). Your User Key is a randomly generated identifier which allows BHBot to send Pushover notifications to your devices. You have to use this key in the settings.ini **_poUserToken_** parameter.
+4. Create a new [application](https://pushover.net/apps) from [here](https://pushover.net/apps/build) and once you are done get the API Token/Key for it and use it in the settings.ini **_poAppToken_** parameter.
+
+## Is Pushover free?
+Short answer: NO.
+
+Long answer: after a 7-day free trial, it costs $4.99 USD once, per-platform (iOS, Android, Desktop). For better details please refer to the [official Pushover documentation](https://pushover.net/faq#overview-fees).
+
+Please note that the BHBot development team is not in anyway related or affiliated with the Pushover ones and that the Pushover integration is an optional feature.
