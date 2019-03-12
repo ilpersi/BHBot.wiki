@@ -3,7 +3,7 @@
 ## What is Pushover?
 In short, Pushover is a service to receive instant push notifications on your phone or tablet from a variety of sources.
 
-## How do I use Pushover
+## How do I use Pushover with BHBot?
 To get started:
 1. Install the [client app](https://pushover.net/clients) on your iPhone/iPad/iPod Touch or Android device, or register your [Desktop](https://pushover.net/clients/desktop) browser.
 2. Launch the client and it will walk you through creating a Pushover account and registering your device with their servers.
