@@ -53,7 +53,7 @@ scheduled to stop the bot.
 
 (Note that Z-cron will need to be ran as admin to reliably kill chrome/java).
 
-# An example Linux setup (depreciated)
+# An example Linux setup (deprecated)
 
 This feature is no longer supported and I cannot guarantee it will stay working with future updates. If you want to try it you can find the files [here](https://github.com/Betalord/BHBot/files/2847321/BHBot_Linux.zip).
 
