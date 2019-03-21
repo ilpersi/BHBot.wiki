@@ -26,3 +26,4 @@ The following settings.ini parameters are available to manage the Pushover integ
 * `poNotifyErrors` 1 to be notified about errors, 0 to disable errors notifications
 * `poNotifyAlive` Keep alive notification to be triggered every n hours, set to 0 to disable keep alive notifications
 * `poNotifyPM` 1 to be notified about PM, 0 to disable PM notifications
+* `poNotifyBribe` 1 to be notified of bribe attempts, 0 to disable bribe notifications
