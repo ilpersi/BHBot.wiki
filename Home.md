@@ -11,7 +11,7 @@
 
 ## Steps:
 * After cloning the repository place `BHBot.jar` and `chromedriver.exe` in the BHBot root directory.
-* Start `chromedriver.exe` then run `init.bat`. This should open a Chromium window with Bit Heroes on Kongregate.
+* Run `init.bat`. This should open a Chromium window with Bit Heroes on Kongregate.
 * The first time you run the bot you will need to allow flash, download and setup the flash installer for Chromium and log in to your account. Afterwords close the bot, you only need to do this once.
 * Run `init.bat`, the bot should open a window with the game centered. Disable all notifications under settings, as they block the bot from reading resource values. Also disable merchants and optionally disable duplicate uncommon/rare familiar persuading.
 * Now you can configure `settings.ini` to your needs.
