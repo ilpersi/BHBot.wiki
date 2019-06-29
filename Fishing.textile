@@ -47,6 +47,8 @@ EndSelect
 	ControlClick($hWnd, "", "WindowsForms10.BUTTON.app.0.141b42a_r9_ad14") ;Auto mode
 	;MouseClick("left", 50, 275, 1, 0)
 
+
+
 Download AutoIT and compile this to fishing.exe and place in the root folder along with the fisher-v1.2.4.exe (both case sensitive).
 
 Requirements in the settings file:
