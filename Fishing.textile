@@ -5,7 +5,7 @@ Download AutoIT and compile this to fishing.exe and place in the root folder alo
 Requirements in the settings file:
 * collectfishingBaits 1
 * doFishing 1
-* rodtype #
-* baitAmount #
+* rodtype 1-5  (white to legendary
+* baitAmount # (amount of bait to use per fishing session)
 
 If the bot has issues automating the interface or keeping the fishing bot window active comment out the ControlClick lines and use Mouseclick instead
