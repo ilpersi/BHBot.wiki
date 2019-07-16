@@ -1,6 +1,6 @@
-"AutoIT Code":https://pastebin.com/AFGRF0Cy
+The ability to use your baits is available thanks to the "Bit-Heroes-Fishing-Bot":https://github.com/tiemonl/Bit-Heroes-Fishing-Bot by "tiemonl":https://github.com/tiemonl, if you like it let him know.
 
-Download AutoIT and compile this to fishing.exe and place in the root folder along with the fisher-v1.2.4.exe (both case sensitive).
+Download the "AutoIT Code":https://pastebin.com/AFGRF0Cy and compile this to fishing.exe and place in the root folder along with the "fisher-v1.2.4.exe":https://github.com/tiemonl/Bit-Heroes-Fishing-Bot/releases/download/v1.2.4/fisher-v1.2.4.exe (both case sensitive).
 
 Requirements in the settings file:
 * collectfishingBaits 1
