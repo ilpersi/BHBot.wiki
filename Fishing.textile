@@ -1,9 +1,0 @@
-The ability to use fishing bait is available thanks to the "Bit-Heroes-Fishing-Bot":https://github.com/tiemonl/Bit-Heroes-Fishing-Bot by "tiemonl":https://github.com/tiemonl, if you like it let him know.
-
-He was kind enough to reconfigure the fishing bot to be run directly by BHBot, to do so place "fisherCLI.exe":https://files.gitter.im/BHBot/Fishing/YOBk/fisherCLI.exe in the root directory and make sure you have these lines in your settings file:
-
-* collectfishingBaits 1
-* doFishing 1
-* baitAmount # (amount of bait to use per fishing session)
-
-Currently the bot will attempt to fish every 6 hours using the selected bait amount, note that using the mouse while the fishing bot is active will cause errors.
