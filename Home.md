@@ -25,7 +25,7 @@ Please take a couple of minutes to review all the required steps before you perf
    * Disable all notifications under game settings, as they block the bot from reading resource values.
    * Also disable merchants and optionally disable duplicate uncommon/rare familiar persuading.
    * Finally in the bot console issue a `stop` command so that the bot will close
-   * You should not run `init.bat` anymore unless you are installing BHBot to a new machine
+   * **You should not run `init.bat` anymore unless you are installing BHBot to a new machine**
 
 6. Once everything is configured run `bhbot.bat` and the bot should start running. If the game window is obtrusive you can use the `hide` command in console to run it in the background.
 
