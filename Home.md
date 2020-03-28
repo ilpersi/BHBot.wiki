@@ -22,15 +22,18 @@ Please take a couple of minutes to review all the required steps before you perf
 5. Run `init.bat`. You should now have two windows, a log window where the bot is logging what is happening and a Chromium window with Bit Heroes on Kongregate.
    * The bot should open the game and enter an idle state.
    * The first time you run the bot you will need to allow Flash, download and setup the flash installer for Chromium and log in to your account.
-   * Disable all notifications under game settings, as they block the bot from reading resource values.
-   * Also disable merchants and optionally disable duplicate uncommon/rare familiar persuading.
-   * Finally in the bot console issue a `stop` command so that the bot will close
-   * **You should not run `init.bat` anymore unless you are installing BHBot to a new machine**
 
-6. Once everything is configured run `bhbot.bat` and the bot should start running. If the game window is obtrusive you can use the `hide` command in console to run it in the background.
+6. Frome Bit Heroes settings, apply the following configurations
+   * Disable all notifications under game setting (they block the bot from reading resource values).
+   * Disable merchants offers.
+   * Optionally disable duplicate uncommon/rare familiar persuading.
+   
+7. Finally in the bot console issue a `stop` command so that the bot will close **You should not run `init.bat` anymore unless you are installing BHBot to a new machine**
+
+7. Once everything is configured run `bhbot.bat` and the bot should start running. If the game window is obtrusive you can use the `hide` command in console to run it in the background.
 
 # Compiling Guide:
-Releases are generally for milestone versions, to get the latest functionality you can clone the project and compile your own BHBot.jar. BHBot is using [Maven](https://maven.apache.org/what-is-maven.html) to manage dependencies and can be compiled with your IDE of choice. We recommend to use [IntelliJ](https://www.jetbrains.com/idea/) as the community edition has built-in support for Maven.
+Releases are generally for milestone versions, to get the latest functionality you can clone the project and compile your own BHBot.jar. BHBot is using [Maven](https://maven.apache.org/what-is-maven.html) to manage dependencies and can be compiled with your IDE of choice. We recommend using [IntelliJ](https://www.jetbrains.com/idea/) as the community edition has built-in support for Maven.
 
 Be aware that while these versions may contain the latest features they are also certainly development builds and will contain their fair share of bugs.
 
