@@ -24,9 +24,17 @@ Please take a couple of minutes to review all the required steps before you perf
    * The first time you run the bot you will need to allow Flash, download and setup the flash installer for Chromium and log in to your account.
 
 6. Frome Bit Heroes settings, apply the following configurations
-   * Disable all notifications under game setting (they block the bot from reading resource values).
-   * Disable merchants offers.
-   * Optionally disable duplicate uncommon/rare familiar persuading.
+   * Disable Auto Pilot on Death (this is required if you want to use the Auto Revive feature)
+   * Disable all notifications (they block the bot from reading resource values).
+   * Disable World Boss Requests
+   * Enable Auto Pilot
+   * Enable Auto Enrage (optional)
+   * Enable Reduced Effects
+   * Disable Battle Text
+   * Disable Overlay Status Bar
+   * Disable Aniations
+   * Decline merchants
+   * Decline Treasures
    
 7. Finally in the bot console issue a `stop` command so that the bot will close **You should not run `init.bat` anymore unless you are installing BHBot to a new machine**
 
