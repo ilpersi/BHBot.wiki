@@ -46,10 +46,10 @@ Only use these steps if you know what you're are doing. Please also note that, a
 1. BHBot requires the Java 11 run time to run correctly. Together with the standard executable version of BHBot you can find a modularized version of the Java run-time that only contains the required libraries. You can find this in the `java-runtime` folder of the distro. If you do not want to use it, get the Java 11 distro of your choice. Our recommendation is fore the [AdoptJDK](https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=hotspot) one.
 
 2. Get the required `.bat` files
-* [bhbot.bat](https://github.com/ilpersi/BHBot/raw/master/bhbot.bat) (Right click -> save as)
-* [init.bat](https://raw.githubusercontent.com/ilpersi/BHBot/master/init.bat) (Right click -> save as)
+   * [bhbot.bat](https://github.com/ilpersi/BHBot/raw/master/bhbot.bat) (Right click -> save as)
+   * [init.bat](https://raw.githubusercontent.com/ilpersi/BHBot/master/init.bat) (Right click -> save as)
 
-3. Review the `.bat` files and make sure that they are pointing at the right java executable
+3. Review the `.bat` files and **make sure that they are pointing at the right java executable**
 
 4. Run `init.bat`. You should now have two windows, a log window where the bot is logging what is happening and a Chromium window with Bit Heroes on Kongregate.
    * The bot should open the game and enter an idle state.
