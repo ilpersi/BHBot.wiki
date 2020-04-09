@@ -13,8 +13,8 @@ Please take a couple of minutes to review all the required steps before you perf
 3. Download all the required files and put them within the folder you just created
    * [Chromedriver v2.44](https://chromedriver.storage.googleapis.com/index.html?path=2.44/)
    * [Compiled BHBot.jar](https://github.com/Betalord/BHBot/releases)
-   * [bhbot.bat](https://github.com/ilpersi/BHBot/raw/master/bhbot.bat) (Right click -> save as)
-   * [init.bat](https://raw.githubusercontent.com/ilpersi/BHBot/master/init.bat) (Right click -> save as)
+   * [bhbot.bat](https://raw.githubusercontent.com/ilpersi/BHBot/java8fixes/bhbot.bat) (Right click -> save as)
+   * [init.bat](https://raw.githubusercontent.com/ilpersi/BHBot/java8fixes/init.bat) (Right click -> save as)
    * [settings.ini](https://raw.githubusercontent.com/ilpersi/BHBot/master/src/main/resources/settings.ini) (Right click -> save as)
 
 4. Review the settings.ini file and adjust it to your needs
