@@ -14,14 +14,17 @@ These are the reccomended settings for the majority of the users
 
 4. Unpack the zip file in the directory you created before `C:\BHBot` and double check you got all the required files
    * BHBot.exe
+   * BHBot.jar
    * chromedriver.exe
    * java-runtime (folder)
 
-5. Run the `BHBot.exe` executable. You should now have two windows, a log window where the bot is logging what is happening and a Chromium window with Bit Heroes on Kongregate.
-   * The bot should open the game and enter an idle state.
-   * The first time you run the bot you will need to allow Flash, download and setup the flash installer for Chromium and log in to your account.
+5. Run the `BHBot.exe` executable. You should now have two windows:
+   * a **console** window where the bot is logging what is happening
+   * a Chromium **web browser** window with Bit Heroes on Kongregate.
+ 
+6. The bot should open the game and enter an idle state: on the first run of the bot you will need to **allow Flash**, download and setup the flash installer for Chromium and log in to your account.
 
-6. From Bit Heroes settings, apply the following configurations
+7. From Bit Heroes settings, apply the following configurations
    * Disable Auto Pilot on Death (this is required if you want to use the Auto Revive feature)
    * Disable all notifications (they block the bot from reading resource values).
    * Disable World Boss Requests
@@ -34,37 +37,24 @@ These are the reccomended settings for the majority of the users
    * Decline merchants
    * Decline Treasures
    
-7. Finally in the bot console issue a `stop` command so that the bot will close.
+8. Finally in the bot console issue a `stop` command so that the bot will close.
 
-8. As it was the first time you run BHBot, a standard `settings.ini` file has been created. Review it and adjust it based on your preferences. Make sure to take your time to perform this step carefully as what you set in `settings.ini` is crucial to run the bot.
+9. As it was the first time you run BHBot, a standard `settings.ini` file has been created. Review it and adjust it based on your preferences. Make sure to take your time to perform this step carefully as what you set in `settings.ini` is crucial to run the bot.
 
-9. Once everything is configured run `BHBot.exe` again and the bot will start running with the settings you applied. If the game window is obtrusive you can use the `hide` command in console to run it in the background.
+10. Once everything is configured run `BHBot.exe` again and the bot will start running with the settings you applied. If the game window is obtrusive you can use the `hide` command in console to run it in the background.
 
 # Java Steps
 Only use these steps if you know what you're are doing. Please also note that, as this procedure is intended for skilled people, the level of details will be high and no support will be provided (unless bugs are present).
 
 1. BHBot requires the Java 11 run time to run correctly. Together with the standard executable version of BHBot you can find a modularized version of the Java run-time that only contains the required libraries. You can find this in the `java-runtime` folder of the distro. If you do not want to use it, get the Java 11 distro of your choice. Our recommendation is fore the [AdoptJDK](https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=hotspot) one.
 
-2. Run `java -jar BHBot.jar init` (make sure to point to the right java path). You should now have two windows, a log window where the bot is logging what is happening and a Chromium window with Bit Heroes on Kongregate.
-   * The bot should open the game and enter an idle state.
-   * The first time you run the bot you will need to allow Flash, download and setup the flash installer for Chromium and log in to your account.
+2. You can get the `BHBot.jar` file from the standard zip package in the release page of BHBot.
 
-3. From Bit Heroes settings, apply the following configurations
-   * Disable Auto Pilot on Death (this is required if you want to use the Auto Revive feature)
-   * Disable all notifications (they block the bot from reading resource values).
-   * Disable World Boss Requests
-   * Enable Auto Pilot
-   * Enable Auto Enrage (optional)
-   * Enable Reduced Effects
-   * Disable Battle Text
-   * Disable Overlay Status Bar
-   * Disable Aniations
-   * Decline merchants
-   * Decline Treasures
-   
-4. Finally in the bot console issue a `stop` command so that the bot will close.
+3. Make sure that no `settings.ini` is present in your folder and run `java -jar BHBot.jar` (make sure to point to the right java path). You should now have two windows:
+   * a **console** window where the bot is logging what is happening
+   * a Chromium **web browser** window with Bit Heroes on Kongregate.
 
-5. Once everything is configured run `bhbot.bat` and the bot should start running. If the game window is obtrusive you can use the `hide` command in console to run it in the background.
+4. Follow from step #6 of the standard process and when asked to restart, run once again `java -jar BHBot.jar`
 
 
 # Compiling Guide:
