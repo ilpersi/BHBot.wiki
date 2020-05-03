@@ -21,10 +21,12 @@ These are the reccomended settings for the majority of the users
 5. Run the `BHBot.exe` executable. You should now have two windows:
    * a **console** window where the bot is logging what is happening
    * a Chromium **web browser** window with Bit Heroes on Kongregate.
+   
+6. If you run BHBot in the past (previous versions) everything should be ok and you skip the remaining steps 
  
-6. The bot should open the game and enter an idle state: on the first run of the bot you will need to **allow Flash**, download and setup the flash installer for Chromium and log in to your account.
+7. The bot should open the game and enter an idle state: on the first run of the bot you will need to **allow Flash**, download and setup the flash installer for Chromium and log in to your account.
 
-7. From Bit Heroes settings, apply the following configurations
+8. From Bit Heroes settings, apply the following configurations
    * Disable Auto Pilot on Death (this is required if you want to use the Auto Revive feature)
    * Disable all notifications (they block the bot from reading resource values).
    * Disable World Boss Requests
@@ -37,11 +39,11 @@ These are the reccomended settings for the majority of the users
    * Decline merchants
    * Decline Treasures
    
-8. Finally in the bot console issue a `stop` command so that the bot will close.
+9. Finally in the bot console issue a `stop` command so that the bot will close.
 
-9. As it was the first time you run BHBot, a standard `settings.ini` file has been created. Review it and adjust it based on your preferences. Make sure to take your time to perform this step carefully as what you set in `settings.ini` is crucial to run the bot.
+10. As it was the first time you run BHBot, a standard `settings.ini` file has been created. Review it and adjust it based on your preferences. Make sure to take your time to perform this step carefully as what you set in `settings.ini` is crucial to run the bot.
 
-10. Once everything is configured run `BHBot.exe` again and the bot will start running with the settings you applied. If the game window is obtrusive you can use the `hide` command in console to run it in the background.
+11. Once everything is configured run `BHBot.exe` again and the bot will start running with the settings you applied. If the game window is obtrusive you can use the `hide` command in console to run it in the background.
 
 # Java Steps
 Only use these steps if you know what you're are doing. Please also note that, as this procedure is intended for skilled people, the level of details will be high and no support will be provided (unless bugs are present).
