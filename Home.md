@@ -8,7 +8,7 @@ These are the reccomended settings for the majority of the users
  (For other platforms search [this link](http://commondatastorage.googleapis.com/chromium-browser-continuous/index.html) for build number 576753)
    * [Adobe Flash](https://get.adobe.com/flashplayer/)
 
-2. Create a folder in which you want to run BHBot, for this tutorial we are going to use `C:\BHBot`. You can choose whatever folder you like.
+2. Create a folder in which you want to run BHBot, for this tutorial we are going to use `C:\BHBot`. You can choose whatever folder you like. If you are running on Windows, **do not extract the bot the in Downloads folder**.
 
 3. Download the latest version of the bot. Pay attention to get the latest **zip** package form the [Release page](https://github.com/ilpersi/BHBot/releases). 
 
